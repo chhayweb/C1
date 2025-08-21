@@ -1,0 +1,89 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-image: url("https://evendo.com/public/assets/vendor-images/001/88/b7/88b7b93bb69a6bc91bb9dda83a9c18d3e2391912.jpeg");
+    font-family: Arial, sans-serif;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat : no-repeat;
+    color: #e2c316;
+}
+h1{
+    margin: 20px 0;
+    text-align: center;
+    color: #fbd604;
+    font-size: 3em;
+}
+p {
+    text-align: center;
+    font-size: 1.2em;
+    margin: 10px 0;
+
+}
+.description {
+    text-align: center;
+    font-size: 1.8em;
+    color: #f5f5f5;
+    margin: 10px 0;
+    font-weight: bold;
+}
+h2 {
+    text-align: center;
+    color: #fff200;
+    margin: 20px 0;
+    background-color: rgba(20, 2, 2, 0.8);
+    padding: 0;
+    margin: auto;
+    max-width: 600px;
+    border: 2px solid #16dfe2;
+    border-radius: 10px;
+    overflow: hidden;
+}
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 600px;
+    border: 2px solid #16dfe2;
+    border-radius: 10px;
+    overflow: hidden;
+    font-size: 1.2em;
+    background-color: rgba(20, 2, 2, 0.8);
+}
+li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+    border-bottom: 1px solid #06fbff;
+}
+li img {    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+footer{
+    text-align: center;
+    padding:10px;
+    font-size: small
+    color: #fbd604; 
+}
+strong {
+    color: #f8dd0d;
+    font-size: 1.5em;
+}
+a {
+    color: #fbd604;
+    text-decoration: none;
+    text-align: center;
+}
+a:hover {
+    color: #111212;
+    text-decoration: none;
+    font-size: 2em;
+
+}
